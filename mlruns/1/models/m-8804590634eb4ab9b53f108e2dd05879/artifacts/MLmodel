@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/Sharmila/231FA04329Set1/mlruns/1/models/m-8804590634eb4ab9b53f108e2dd05879/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.7
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.16.0
+model_id: m-8804590634eb4ab9b53f108e2dd05879
+model_size_bytes: 2189404
+model_uuid: m-8804590634eb4ab9b53f108e2dd05879
+prompts: null
+run_id: 8fbd6672bea44155bd148b9cf8ee77ac
+utc_time_created: '2026-12-05 06:21:59.443071'
